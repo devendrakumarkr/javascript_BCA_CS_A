@@ -99,3 +99,5 @@ console.log(para)
 // div2.addEventListener('click',()=>{console.log("Div2")},true)
 // btn.addEventListener('click',()=>{console.log("Button")},true)
 
+console.log("New Code")
+
