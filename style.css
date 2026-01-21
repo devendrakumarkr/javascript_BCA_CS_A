@@ -1,0 +1,8 @@
+button{
+    background-color: darkgreen;
+    color: white;
+    border: none;
+    width: 75px;
+    height: 25px;
+    border-radius: 30px;
+}
